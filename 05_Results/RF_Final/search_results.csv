@@ -1,0 +1,13 @@
+rank_test_score,mean_test_score,std_test_score,params
+1,0.24599388340922795,0.057836763128132795,"{'clf__min_samples_leaf': 5, 'clf__max_samples': 0.8, 'clf__max_features': 0.35, 'clf__max_depth': 20, 'clf__criterion': 'entropy', 'clf__class_weight': 'balanced'}"
+2,0.24079839302425468,0.05193342569761994,"{'clf__min_samples_leaf': 3, 'clf__max_samples': 0.5, 'clf__max_features': 'log2', 'clf__max_depth': None, 'clf__criterion': 'entropy', 'clf__class_weight': 'balanced'}"
+3,0.24067335333894055,0.05804192926069514,"{'clf__min_samples_leaf': 20, 'clf__max_samples': None, 'clf__max_features': 0.2, 'clf__max_depth': 8, 'clf__criterion': 'entropy', 'clf__class_weight': 'balanced'}"
+4,0.23997169434854482,0.06247773344600402,"{'clf__min_samples_leaf': 1, 'clf__max_samples': 0.5, 'clf__max_features': 0.35, 'clf__max_depth': 8, 'clf__criterion': 'entropy', 'clf__class_weight': 'balanced'}"
+5,0.23643934545513795,0.057237742610878425,"{'clf__min_samples_leaf': 1, 'clf__max_samples': 0.5, 'clf__max_features': 0.2, 'clf__max_depth': 20, 'clf__criterion': 'gini', 'clf__class_weight': 'balanced'}"
+6,0.23113963997631756,0.05308183372946527,"{'clf__min_samples_leaf': 10, 'clf__max_samples': 0.5, 'clf__max_features': 0.35, 'clf__max_depth': 12, 'clf__criterion': 'entropy', 'clf__class_weight': 'balanced_subsample'}"
+7,0.23108375225021174,0.04970371555914238,"{'clf__min_samples_leaf': 10, 'clf__max_samples': 0.5, 'clf__max_features': 0.2, 'clf__max_depth': 12, 'clf__criterion': 'entropy', 'clf__class_weight': 'balanced_subsample'}"
+8,0.2295942665053241,0.04320961137110886,"{'clf__min_samples_leaf': 10, 'clf__max_samples': 0.5, 'clf__max_features': 'log2', 'clf__max_depth': 20, 'clf__criterion': 'entropy', 'clf__class_weight': 'balanced_subsample'}"
+9,0.22760052993473492,0.05321030570044587,"{'clf__min_samples_leaf': 5, 'clf__max_samples': 0.5, 'clf__max_features': 'sqrt', 'clf__max_depth': 8, 'clf__criterion': 'gini', 'clf__class_weight': 'balanced'}"
+10,0.22092954303402,0.05022849502521477,"{'clf__min_samples_leaf': 3, 'clf__max_samples': 0.8, 'clf__max_features': 'log2', 'clf__max_depth': 8, 'clf__criterion': 'gini', 'clf__class_weight': 'balanced'}"
+11,0.21917177735495824,0.05556627044030648,"{'clf__min_samples_leaf': 3, 'clf__max_samples': 0.8, 'clf__max_features': 0.35, 'clf__max_depth': 8, 'clf__criterion': 'entropy', 'clf__class_weight': 'balanced_subsample'}"
+12,0.2128142876405858,0.049771218507485906,"{'clf__min_samples_leaf': 3, 'clf__max_samples': 0.5, 'clf__max_features': 0.2, 'clf__max_depth': 8, 'clf__criterion': 'gini', 'clf__class_weight': 'balanced_subsample'}"

@@ -1,0 +1,18 @@
+DUX CONFUSION DETECTION - MODEL COMPARISON
+
+Selected model: XGBoost
+Feature count: 77
+Grouped CV PR-AUC: 0.27572
+DEV OOF PR-AUC: 0.25454
+HOLDOUT PR-AUC: 0.22490
+HOLDOUT ROC-AUC: 0.80267
+Precision: 0.25490
+Recall: 0.44444
+F1: 0.32399
+Threshold selected on DEV: 0.18455
+
+Limitation:
+The current holdout was used in earlier experiments. It is not an untouched final test.
+
+Next step:
+Validate with a new unseen session-level holdout or nested grouped cross-validation.

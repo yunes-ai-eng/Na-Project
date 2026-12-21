@@ -1,0 +1,15 @@
+{
+  "Target": "any_positive",
+  "Windows": 7957,
+  "Positive_Windows": 570,
+  "Prevalence": 0.07163503833102929,
+  "Features": 77,
+  "Nested_OOF_PR_AUC": 0.22996993378159755,
+  "Nested_OOF_ROC_AUC": 0.8009533105811775,
+  "OOF_Threshold_Max_F1": 0.11742004007101059,
+  "OOF_F1": 0.3286278938452851,
+  "OOF_Precision": 0.24229808492922564,
+  "OOF_Recall": 0.5105263157894737,
+  "OOF_Balanced_Accuracy": 0.6936684645144742,
+  "OOF_Brier": 0.0608610795584685
+}

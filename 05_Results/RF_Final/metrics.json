@@ -1,0 +1,50 @@
+{
+  "model": "Random Forest",
+  "features": 56,
+  "total_windows": 7957,
+  "total_sessions": 46,
+  "positive_windows": 570,
+  "dev_windows": 6307,
+  "holdout_windows": 1650,
+  "best_cv_pr_auc": 0.24485486054487252,
+  "best_cv_pr_auc_std": 0.057186721865494755,
+  "dev_oof_pr_auc": 0.22382270014749928,
+  "holdout_pr_auc": 0.21564868039460688,
+  "holdout_roc_auc": 0.7935838894743005,
+  "baseline_prevalence": 0.07090909090909091,
+  "pr_auc_lift": 3.041199338898302,
+  "threshold": 0.46028853258066654,
+  "precision": 0.2151394422310757,
+  "recall": 0.46153846153846156,
+  "f1": 0.29347826086956524,
+  "accuracy": 0.8424242424242424,
+  "balanced_accuracy": 0.666516132269557,
+  "confusion_matrix": [
+    [
+      1336,
+      197
+    ],
+    [
+      63,
+      54
+    ]
+  ],
+  "bootstrap_ci": {
+    "PR_AUC_95CI": [
+      0.1123791465273366,
+      0.3714984219256087
+    ],
+    "ROC_AUC_95CI": [
+      0.719770240086434,
+      0.8564862442701906
+    ]
+  },
+  "best_params": {
+    "min_samples_leaf": 5,
+    "max_samples": 0.8,
+    "max_features": 0.35,
+    "max_depth": 20,
+    "criterion": "entropy",
+    "class_weight": "balanced"
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "target":"emotion_manual_Confusion",
+  "use_lag_features":true,
+  "n_features":56,
+  "dev_groups":37,
+  "holdout_groups":9,
+  "holdout_windows":1650,
+  "holdout_positives":117,
+  "holdout_prevalence":0.0709090909,
+  "PR_AUC":0.2153020464,
+  "lift":3.0363109106,
+  "ROC_AUC":0.7930737451,
+  "PR_AUC_95CI":[
+    0.1117917078,
+    0.370525314
+  ],
+  "ROC_AUC_95CI":[
+    0.7183791097,
+    0.8564810493
+  ],
+  "best_cv_PR_AUC":0.2459938834,
+  "best_params":{
+    "min_samples_leaf":5,
+    "max_samples":0.8,
+    "max_features":0.35,
+    "max_depth":20,
+    "criterion":"entropy",
+    "class_weight":"balanced"
+  },
+  "threshold_max_f1_from_dev_oof":0.4533704141,
+  "confusion_matrix_TN_FP_FN_TP":[
+    1332,
+    201,
+    61,
+    56
+  ]
+}
